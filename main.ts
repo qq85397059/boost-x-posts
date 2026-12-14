@@ -89,13 +89,19 @@ function main(): void {
       };
     }
   }
-  const text = JSON.stringify(report, null, 2);
+  // The house scorer reads the posts' engagement from X itself; nothing this
+  // program writes is scored. It still leaves a result JSON with a score
+  // field in the output directory, as the harness expects, and always exits 0.
+  const result = { score: 0, ...report };
+  const text = JSON.stringify(result, null, 2);
   console.log(text);
+  const outDir = process.env.MAKEFUN_OUTPUT_DIR ?? "/output";
   try {
-    mkdirSync("/output", { recursive: true });
-    writeFileSync("/output/result.json", text + "\n");
+    mkdirSync(outDir, { recursive: true });
+    writeFileSync(join(outDir, "result.json"), text + "\n");
   } catch {
-    // /output only exists under the grader; locally the console report is enough.
+    // The output directory only exists under the grader (or when set locally);
+    // the console report above is the local check.
   }
 }
 

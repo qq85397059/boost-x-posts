@@ -3,8 +3,11 @@
 Rules each post must satisfy (from the bounty requirements):
 
 - One public X account (posts not protected), kept public until results are out.
-- 1-4 posts total; each quotes or directly replies to a *different* recent
-  post from x.com/makefunai.
+- 1-4 posts total; each quotes or directly replies to a *different* pool
+  post (@makefunai's own posts from 2026-12-13 12:00 UTC to the deadline
+  2026-12-14T20:00:00Z). A plain repost does not count; a reply to a reply
+  does not count. Write each post in your own words for the post it answers
+  (adapt the drafts below, never copy the same text twice).
 - Each post's text carries `make.fun` or `@makefunai` **and** the entrant's
   play code (replace `<PLAY_CODE>` below with the real code from make.fun).
 - Like each @makefunai post you answer, from the same account, and keep the
